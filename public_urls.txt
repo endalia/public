@@ -6,7 +6,6 @@ end03auth.endaliahr.com
 end03budget.endaliahr.com
 end03communication.endaliahr.com
 end03compensation.endaliahr.com
-end03compensationcompatibility.endaliahr.com
 end03development.endaliahr.com
 end03expenses.endaliahr.com
 end03holidays.endaliahr.com
